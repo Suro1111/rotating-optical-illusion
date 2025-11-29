@@ -1,0 +1,43 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  height: 1150px;
+  width: 1150px;
+  position: absolute;
+  top: -20%;
+  transform: scale(6);
+}
+
+.white {
+  height: 90%;
+  width: 90%;
+  background: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -45% 0 0 -45%;
+}
+
+.black {
+  background: black;
+  animation: rotate 20s infinite linear;
+  animation-name: rotate;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 15s;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
